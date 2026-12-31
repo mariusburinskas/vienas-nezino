@@ -60,5 +60,5 @@ let installPrompt
 window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;$('install').hidden=false})
 $('install').addEventListener('click',async()=>{if(!installPrompt)return;let prompt=installPrompt;installPrompt=null;$('install').hidden=true;try{await prompt.prompt()}catch(error){console.error('Nepavyko įdiegti programėlės:',error);alert('Nepavyko atidaryti diegimo lango. Pabandykite įdiegti per naršyklės meniu.')}})
 window.addEventListener('appinstalled',()=>{installPrompt=null;$('install').hidden=true})
-if('serviceWorker'in navigator&&window.isSecureContext&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('./vienas-nezino-sw.js',{scope:'./Vienas-nezino.html'}).catch(error=>{console.error('Nepavyko įjungti veikimo be interneto:',error);alert('Nepavyko įjungti veikimo be interneto. Patikrinkite ryšį ir perkraukite puslapį.')})
+if('serviceWorker'in navigator&&window.isSecureContext&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('./vienas-nezino-sw.js',{scope:'./'}).catch(error=>{console.error('Nepavyko įjungti veikimo be interneto:',error);alert('Nepavyko įjungti veikimo be interneto. Patikrinkite ryšį ir perkraukite puslapį.')})
 </script></html>

@@ -1,6 +1,7 @@
-const CACHE = 'vienas-nezino-v1'
+const CACHE = 'vienas-nezino-v2'
 const assets = [
-  './Vienas-nezino.html',
+  './',
+  './index.html',
   './vienas-nezino.webmanifest',
   './vienas-nezino-pwa/icon-180.png',
   './vienas-nezino-pwa/icon-192.png',
