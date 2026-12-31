@@ -1,0 +1,16 @@
+{
+  "id": "./Vienas-nezino.html",
+  "name": "Vienas nežino",
+  "short_name": "Vienas nežino",
+  "description": "Asociacijų žaidimas vienam telefonui.",
+  "lang": "lt",
+  "start_url": "./Vienas-nezino.html",
+  "scope": "./Vienas-nezino.html",
+  "display": "standalone",
+  "background_color": "#092b2f",
+  "theme_color": "#092b2f",
+  "icons": [
+    { "src": "vienas-nezino-pwa/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "vienas-nezino-pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
